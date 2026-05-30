@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P2P CoParent — Support</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #333; }
+        h1 { font-size: 1.8em; }
+        h2 { font-size: 1.3em; margin-top: 2em; }
+        h3 { font-size: 1.1em; margin-top: 1.5em; margin-bottom: 0.3em; }
+        p, li { font-size: 1em; }
+        a { color: #007AFF; }
+        .contact { background: #f0f4ff; padding: 20px; border-radius: 12px; margin-top: 2em; }
+    </style>
+</head>
+<body>
+    <h1>P2P CoParent — Support</h1>
+    <p>P2P CoParent is a private, serverless co-parenting ledger for separated or divorced parents. Track shared expenses, custody periods, journal entries, and reimbursements — all stored locally on your device. Sync with the other parent over Bluetooth during in-person hand-offs. No server, no shared account, no subscription.</p>
+
+    <h2>Getting Started</h2>
+    <ul>
+        <li><strong>Set up your name</strong> — Go to Settings and enter your name and the other parent's name. This is used throughout the app and in PDF reports.</li>
+        <li><strong>Pair with the other parent</strong> — Go to Settings and tap Show pairing code. Have the other parent scan your QR code during your first in-person hand-off. Pairing only needs to be done once.</li>
+        <li><strong>Add expenses</strong> — Tap the Expenses tab and use the + button to log a shared expense. Set the amount, category, who paid, and the split percentage.</li>
+        <li><strong>Log custody</strong> — Tap the Custody tab and use the + button to record a planned or actual custody period.</li>
+    </ul>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>Does this app require a subscription?</h3>
+    <p>No. P2P CoParent is free to download and use. The only purchase is a one-time $1.99 unlock for PDF export. Once purchased, you can generate unlimited reports forever with no additional charges.</p>
+
+    <h3>Does my data go to a server or cloud?</h3>
+    <p>No. All ledger data is stored entirely on your device using Apple's encrypted SwiftData framework. Nothing is uploaded to any server. The app works fully offline.</p>
+
+    <h3>How does syncing work?</h3>
+    <p>Sync happens over Bluetooth when both parents open the Sync tab and tap Start hand-off while physically near each other. No internet connection is required. All synced data is encrypted end-to-end using a shared secret that never leaves your devices.</p>
+
+    <h3>Do I need WiFi for the hand-off sync?</h3>
+    <p>No internet or WiFi network is required. However, the WiFi radio on both phones must be turned on (the radio, not a network connection). Turn WiFi off in Settings rather than using airplane mode — airplane mode powers the WiFi radio off completely and will prevent discovery. Bluetooth must also be on.</p>
+
+    <h3>What is the QR code pairing for?</h3>
+    <p>Pairing establishes a shared encryption key between your two devices. Only devices that have been paired can read each other's synced data. Pairing only needs to be done once. If you or the other parent gets a new phone, you will need to pair again.</p>
+
+    <h3>What happens if both parents edit the same record?</h3>
+    <p>P2P CoParent uses a conflict-free merge system. When syncing, the most recently edited version of any record wins. Deletions are also synchronized, so if one parent deletes a record, it is removed on both devices after the next sync.</p>
+
+    <h3>Why does the Custody screen show the same parent on both phones after syncing?</h3>
+    <p>After syncing, both phones show the correct parent for each custody period. If you see an unexpected name, make sure both parents have entered their names correctly in Settings and that the app is updated to the latest version.</p>
+
+    <h3>Why does a custody overlap warning appear?</h3>
+    <p>When you save a custody period that overlaps with an existing one, P2P CoParent warns you. You can tap <strong>Edit Time</strong> to correct the times, or tap <strong>Shared Time</strong> if both parents genuinely plan to be with the child at the same time — for example, a school event or birthday party.</p>
+
+    <h3>How does PDF export work?</h3>
+    <p>Go to Settings, tap Export PDF report, choose a date range, and tap Generate PDF report. The first time you tap Generate, you will be prompted to unlock PDF export for a one-time $1.99 purchase. After purchasing, you can generate reports at any time at no additional cost.</p>
+
+    <h3>I already purchased PDF Export but it is asking me to buy again.</h3>
+    <p>Tap Restore Purchase on the purchase screen. Your Apple ID will be verified and the purchase will be restored at no charge. If the problem persists, make sure you are signed in with the same Apple ID you used for the original purchase.</p>
+
+    <h3>What is included in the PDF report?</h3>
+    <p>The PDF report covers the date range you choose and includes: all shared expenses with receipt images, reimbursement history, custody log, and journal entries. The report is formatted for legal use and is suitable for mediation, court proceedings, and legal counsel.</p>
+
+    <h3>Can I attach receipts to expenses?</h3>
+    <p>Yes. When adding or editing an expense, tap the receipt camera icon to attach up to 5 photos. Receipts are included in the PDF report appendix with cross-references to the relevant expense rows.</p>
+
+    <h3>How do I track partial payments toward a reimbursement?</h3>
+    <p>Go to Expenses and tap Reimbursements. Any shared expense with a balance appears there automatically. Tap an expense to view its payment history and use the + button to record a payment installment. The remaining balance updates with each payment.</p>
+
+    <h3>Where is the data stored if I delete the app?</h3>
+    <p>All ledger data is stored locally on your device. Deleting the app removes all data permanently. The shared pairing key is stored in your device's Keychain and is also removed when the app is deleted.</p>
+
+    <h3>Can I reset the pairing without losing my ledger data?</h3>
+    <p>Yes. Go to Settings and tap Reset pairing. This removes the shared encryption key and plan connection from your device. Your expenses, custody records, journal entries, and reimbursements are not affected. You will need to pair with the other parent again to resume syncing.</p>
+
+    <div class="contact">
+        <h2 style="margin-top: 0;">Contact</h2>
+        <p>Have a question, found a bug, or want to share feedback? Email us at:<br>
+        <strong><a href="mailto:andy.x.meyers@gmail.com">andy.x.meyers@gmail.com</a></strong></p>
+    </div>
+
+    <p style="margin-top: 2em;"><a href="privacy-policy.html">Privacy Policy</a></p>
+</body>
+</html>
